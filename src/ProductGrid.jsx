@@ -1,6 +1,7 @@
 import React from 'react';
 
 export default function ProductGrid({ resource }) {
+ // cant use await as we are not using rsc framework here
   const products = React.use(resource);
   console.log(products);
   return (
